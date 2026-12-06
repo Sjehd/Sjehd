@@ -22,9 +22,17 @@ A documentation-only contribution clarifying the difference between an omitted/u
 
 **Status:** Open — awaiting maintainer review. Not merged.
 
+### Vite — worker format default proposal
+
+[PR #24331: default workers to ES module format](https://github.com/vitejs/vite/pull/24331)
+
+A focused proposal updating the resolved worker format default, its TypeScript documentation, the public option docs, and a regression test.
+
+**Status:** Open — CI checks are running; not merged.
+
 ## Learning and exploration
 
-- [Vite](https://github.com/vitejs/vite): studying the build pipeline and dependency/license reporting. My repository is a fork for source-code exploration, not an upstream contribution or a project I maintain.
+- [Vite](https://github.com/vitejs/vite): studying the build pipeline and contributing through upstream pull requests. I do not maintain Vite.
 
 ## My approach
 
