@@ -14,21 +14,13 @@ I’m building my open-source experience by studying established projects, repro
 
 ## Open-source contribution
 
-### Pino — documentation clarification
-
-[PR #2572: clarify undefined redact censor behavior](https://github.com/pinojs/pino/pull/2572)
-
-A documentation-only contribution clarifying the difference between an omitted/undefined censor option and a censor function that returns `undefined`.
-
-**Status:** Open — awaiting maintainer review. Not merged.
-
 ### Vite — worker format default proposal
 
 [PR #24331: default workers to ES module format](https://github.com/vitejs/vite/pull/24331)
 
 A focused proposal updating the resolved worker format default, its TypeScript documentation, the public option docs, and a regression test.
 
-**Status:** Open — CI checks are running; not merged.
+**Status:** Open — all reported required build, test, lint, and security checks passed; awaiting maintainer review. Not merged.
 
 ## Learning and exploration
 
