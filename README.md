@@ -1,41 +1,38 @@
 # Hi, I'm Seid 👋
 
-I'm an independent developer from Montenegro, focused on learning through real-world JavaScript and Node.js codebases.
+Independent developer from Montenegro, focused on JavaScript, Node.js, TypeScript tooling, and practical open-source engineering.
 
-I’m building my open-source experience by studying established projects, reproducing behavior, reading source code, and contributing carefully scoped fixes and documentation improvements.
+I learn and contribute by studying established codebases, reproducing bugs, writing focused regression tests, and documenting behavior clearly.
+
+## Open-source projects
+
+| Project | What it does |
+| --- | --- |
+| [node-project-doctor](https://github.com/Sjehd/node-project-doctor) | Zero-dependency Node.js CLI for auditing project configuration, scripts, runtime requirements, lockfiles, and repository hygiene. |
+| [fetch-retry-policy](https://github.com/Sjehd/fetch-retry-policy) | Dependency-free Fetch wrapper with bounded retries, Retry-After support, abort handling, and safe-method defaults. |
+| [vite-worker-migration-check](https://github.com/Sjehd/vite-worker-migration-check) | AST-based Vite worker migration audit with a CLI and reusable GitHub Action. |
+
+## Upstream activity
+
+- [Undici #6344](https://github.com/nodejs/undici/pull/6344) — merged on 6 December 2026; the change was subsequently reverted upstream in [#6347](https://github.com/nodejs/undici/pull/6347). Listed transparently as a merged-then-reverted contribution, not as a lasting code change.
+- [React #38648](https://github.com/facebook/react/pull/38648) — open pull request; DCO check requires the contributor's personal certification.
+- [typescript-eslint #13294](https://github.com/typescript-eslint/typescript-eslint/issues/13294) — reproducible issue report with an accepting-PRs label; no pull request is claimed.
+
+I do not count closed, duplicate, fork-only, or unmerged work as merged upstream contributions.
+
+## Engineering approach
+
+- Reproduce before proposing a fix.
+- Keep changes small and reviewable.
+- Add regression tests for reported behavior.
+- Run relevant tests, lint, type checks, and formatting.
+- Follow each project's contribution and licensing requirements.
+- Record the actual outcome of every upstream review.
 
 ## Current focus
 
-- JavaScript and Node.js
-- Understanding large, existing codebases
-- Debugging and reproducible bug reports
-- Clear technical documentation
-- Tests and small, reviewable changes
-
-## Open-source contribution
-
-### Vite — worker format default proposal
-
-[PR #24331: default workers to ES module format](https://github.com/vitejs/vite/pull/24331)
-
-A focused proposal updating the resolved worker format default, its TypeScript documentation, the public option docs, and a regression test.
-
-**Status:** Open — all reported required build, test, lint, and security checks passed; awaiting maintainer review. Not merged.
-
-## Learning and exploration
-
-- [Vite](https://github.com/vitejs/vite): studying the build pipeline and contributing through upstream pull requests. I do not maintain Vite.
-
-## My approach
-
-1. Understand the existing behavior before proposing a change.
-2. Reproduce the issue or ambiguity.
-3. Keep changes focused and explain why they are needed.
-4. Verify changes with relevant tests or documentation checks.
-5. Respect maintainers' feedback and project conventions.
-
-I'm early in my open-source journey, and I'm working toward becoming a consistent contributor whose work is useful, accurate, and easy to review.
+JavaScript and Node.js tooling, TypeScript infrastructure, test reliability, dependency compatibility, and maintainable developer tools.
 
 ---
 
-*Learning in public. Improving one carefully verified contribution at a time.*
+*Learning in public. Building useful tools. Improving established projects one carefully verified contribution at a time.*
