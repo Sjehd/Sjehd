@@ -9,8 +9,13 @@ I learn and contribute by studying established codebases, reproducing bugs, writ
 | Project | What it does |
 | --- | --- |
 | [node-project-doctor](https://github.com/Sjehd/node-project-doctor) | Zero-dependency Node.js CLI for auditing project configuration, scripts, runtime requirements, lockfiles, and repository hygiene. |
-| [fetch-retry-policy](https://github.com/Sjehd/fetch-retry-policy) | Dependency-free Fetch wrapper with bounded retries, Retry-After support, abort handling, and safe-method defaults. |
+| [fetch-retry-policy](https://github.com/Sjehd/fetch-retry-policy) | Dependency-free Fetch wrapper with bounded retries, HTTP-compliant Retry-After parsing, abort handling, and safe-method defaults. |
+| [http-security-headers](https://github.com/Sjehd/http-security-headers) | Zero-dependency CLI and library for auditing HTTP security response headers with actionable findings. |
+| [env-contract-check](https://github.com/Sjehd/env-contract-check) | Compares `.env.example` and `.env` variable names without printing secret values. |
+| [jsonl-check](https://github.com/Sjehd/jsonl-check) | Streaming JSON Lines validator with line-numbered diagnostics and machine-readable reports. |
 | [vite-worker-migration-check](https://github.com/Sjehd/vite-worker-migration-check) | AST-based Vite worker migration audit with a CLI and reusable GitHub Action. |
+
+These projects are small, early-stage developer tools. Their repositories include tests and CI; npm registry publication and external adoption are not claimed.
 
 ## Upstream activity
 
