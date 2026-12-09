@@ -33,6 +33,7 @@ I do not count closed, duplicate, fork-only, or unmerged work as merged upstream
 - Keep changes small and reviewable.
 - Add regression tests for reported behavior.
 - Run relevant tests, lint, type checks, and formatting.
+- Pin GitHub Actions to verified upstream commit SHAs and keep workflow permissions scoped.
 - Follow each project's contribution and licensing requirements.
 - Record the actual outcome of every upstream review.
 
